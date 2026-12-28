@@ -47,7 +47,7 @@ offline.sh 用虚拟数据验证解析、状态说明、记录编解码、上传
 2. 在 `../docs/releases/版本号.md` 写更新说明，提交并推送到 main。
 3. 运行 `bash release.sh`。
 
-脚本用 Developer ID 签名、交给 Apple 公证，再创建标签和 GitHub Release，并附上 zip 安装包。加上 `--export` 时公证后停止，不发布。公证通常几分钟，第一次可能要几小时。
+脚本用 Developer ID 签名、交给 Apple 公证，再创建标签和 GitHub Release，并附上 zip 安装包。加上 `--export` 时公证后停止，不发布。公证通常几分钟，有时要更久。等待 30 分钟仍没有结果时脚本会停下，之后运行 `bash release.sh --resume`，用同一个安装包接着等待并发布。
 
 需要在仓库根目录的 `.env.release` 中写明 App Store Connect API 密钥的 `ASC_KEY_ID`、`ASC_KEY_PATH` 和 `ASC_ISSUER_ID`，该文件不进入 Git。发布还需要登录 GitHub 命令行工具 `gh`。
 
