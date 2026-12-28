@@ -1293,6 +1293,23 @@
         }
       }
     },
+    "关于" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "About"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "关于"
+          }
+        }
+      }
+    },
     "关闭" : {
       "extractionState" : "manual",
       "localizations" : {
@@ -2784,6 +2801,23 @@
         }
       }
     },
+    "看看示例" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "View example"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "看看示例"
+          }
+        }
+      }
+    },
     "确认已经能看到额度。" : {
       "extractionState" : "manual",
       "localizations" : {
@@ -2797,6 +2831,40 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "确认已经能看到额度。"
+          }
+        }
+      }
+    },
+    "示例" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Example"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "示例"
+          }
+        }
+      }
+    },
+    "示例，读数是虚构的" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Example with made-up readings"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "示例，读数是虚构的"
           }
         }
       }
@@ -3311,6 +3379,23 @@
         }
       }
     },
+    "退出示例" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Exit example"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "退出示例"
+          }
+        }
+      }
+    },
     "选一次 CodexBar 的快照目录，之后会自动读取。只读，不会改动里面的内容。" : {
       "extractionState" : "manual",
       "localizations" : {
@@ -3426,6 +3511,23 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "重置时约用 %@%%"
+          }
+        }
+      }
+    },
+    "隐私政策" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Privacy policy"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "隐私政策"
           }
         }
       }
