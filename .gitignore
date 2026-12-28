@@ -1,0 +1,12 @@
+.DS_Store
+*.app/
+*.xcuserstate
+xcuserdata/
+DerivedData/
+.build/
+lab/
+*.xcresult/
+*.mobileprovision
+*.p12
+.env*
+*.log

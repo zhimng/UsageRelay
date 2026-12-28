@@ -1,0 +1,16 @@
+<plist version="1.0"><dict>
+<key>CFBundleIdentifier</key><string>com.bee.UsageRelay</string>
+<key>CFBundleName</key><string>UsageRelay</string>
+<key>CFBundleDisplayName</key><string>UsageRelay</string>
+<key>CFBundleExecutable</key><string>UsageRelay</string>
+<key>CFBundleIconFile</key><string>AppIcon</string>
+<key>CFBundlePackageType</key><string>APPL</string>
+<key>CFBundleShortVersionString</key><string>0.4.1</string>
+<key>CFBundleVersion</key><string>5</string>
+<key>CFBundleDevelopmentRegion</key><string>en</string>
+<key>CFBundleLocalizations</key><array><string>zh-Hans</string><string>en</string></array>
+<key>LSApplicationCategoryType</key><string>public.app-category.developer-tools</string>
+<key>LSMinimumSystemVersion</key><string>14.0</string>
+<key>LSUIElement</key><true/>
+<key>NSPrincipalClass</key><string>NSApplication</string>
+</dict></plist>
